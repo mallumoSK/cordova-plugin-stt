@@ -1,0 +1,41 @@
+{
+  "name": "cordova-plugin-stt",
+  "version": "1.0.2",
+  "description": "Cordova STT Plugin",
+  "cordova": {
+    "id": "cordova-plugin-stt",
+    "platforms": [
+      "android"
+    ]
+  },
+  "repository": "github:mallumoSK/cordova-plugin-stt",
+  "bugs": "https://github.com/mallumoSK/cordova-plugin-stt/issues",
+  "keywords": [
+    "cordova",
+    "stt",
+    "ecosystem:cordova"
+  ],
+  "scripts": {
+    "test": "npm run lint",
+    "lint": "eslint ."
+  },
+  "author": "Apache Software Foundation",
+  "license": "Apache-2.0",
+  "engines": {
+    "cordovaDependencies": {
+      "2.1.0": {
+        "cordova-electron": ">=3.0.0"
+      },
+      "3.0.0": {
+        "cordova-electron": ">=3.0.0",
+        "cordova-android": ">=7.0.0"
+      },
+      "4.0.0": {
+        "cordova": ">100"
+      }
+    }
+  },
+  "devDependencies": {
+    "@cordova/eslint-config": "^5.1.0"
+  }
+}
